@@ -7,4 +7,5 @@ git commit -m '<msg>'
 
 git status
 git log - history of all commits
-git checkout -b <branchName>
+git checkout -b <branchName> - creates new branch
+git checkout <branchName> - switches branch
