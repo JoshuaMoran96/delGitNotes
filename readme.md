@@ -11,3 +11,8 @@ git checkout -b <branchName> - creates new branch
 git checkout <branchName> - switches branch
 
 git merge <otherBranchName>
+
+git remote add origin <url>
+git remote -v
+
+git push origin <branchName>
